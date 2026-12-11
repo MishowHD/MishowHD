@@ -3,6 +3,10 @@ name: Update terminal cards
 on:
   schedule:
     - cron: "0 4 * * *"
+  push:
+    paths:
+      - "scripts/**"
+      - "assets/terminal.tmpl.svg"
   workflow_dispatch:
 
 permissions:
