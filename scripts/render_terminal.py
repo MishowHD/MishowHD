@@ -8,6 +8,7 @@ Standard library only, so it runs anywhere Python 3 is installed.
 
 import json
 import os
+import urllib.parse
 import urllib.request
 
 USER = os.environ.get("GH_USER", "MishowHD")
@@ -42,24 +43,28 @@ def api(path):
         return json.load(response)
 
 
-def commits():
+def search_total(kind, query):
     try:
-        return api(f"/search/commits?q=author:{USER}&per_page=1").get("total_count")
+        quoted = urllib.parse.quote(query)
+        return api(f"/search/{kind}?q={quoted}&per_page=1").get("total_count")
     except Exception:
         return None
 
 
 def main():
     user = api(f"/users/{USER}")
-    since = (user.get("created_at") or "")[:4]
-    total_commits = commits()
+    q = lambda extra: f"author:{USER} {extra}".strip()
 
-    parts = [f"repos {user.get('public_repos', 0)}"]
-    if total_commits is not None:
-        parts.append(f"commits {total_commits}")
-    parts.append(f"followers {user.get('followers', 0)}")
-    parts.append(f"since {since}")
-    stats = " · ".join(parts)
+    values = {
+        "REPOS": user.get("public_repos", 0),
+        "COMMITS": search_total("commits", q("")),
+        "PRS": search_total("issues", q("type:pr")),
+        "MERGED": search_total("issues", q("type:pr is:merged")),
+        "ISSUES": search_total("issues", q("type:issue")),
+        "REVIEWS": search_total("issues", f"reviewed-by:{USER} type:pr"),
+        "FOLLOWERS": user.get("followers", 0),
+        "SINCE": (user.get("created_at") or "")[:4],
+    }
 
     with open(TEMPLATE, encoding="utf-8") as handle:
         template = handle.read()
@@ -68,11 +73,12 @@ def main():
         svg = template
         for key, value in palette.items():
             svg = svg.replace("{{" + key + "}}", value)
-        svg = svg.replace("{{STATS}}", stats)
+        for key, value in values.items():
+            svg = svg.replace("{{" + key + "}}", "—" if value is None else str(value))
         out = os.path.join(ROOT, "assets", f"terminal-{name}.svg")
         with open(out, "w", encoding="utf-8") as handle:
             handle.write(svg)
-        print(f"wrote {out}: {stats}")
+        print(f"wrote {out}: " + " ".join(f"{k}={values[k]}" for k in values))
 
 
 if __name__ == "__main__":

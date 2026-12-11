@@ -3,10 +3,6 @@ name: Update terminal cards
 on:
   schedule:
     - cron: "0 4 * * *"
-  push:
-    paths:
-      - "scripts/**"
-      - "assets/terminal.tmpl.svg"
   workflow_dispatch:
 
 permissions:
@@ -24,13 +20,16 @@ jobs:
         run: python3 scripts/render_terminal.py
 
       - name: Commit changes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if git diff --quiet -- assets; then
             echo "Nothing to update."
             exit 0
           fi
+          bot_id=$(gh api user --jq .id)
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "${bot_id}+github-actions[bot]@users.noreply.github.com"
           git add assets/terminal-dark.svg assets/terminal-light.svg
           git commit -m "chore: update terminal stats"
           git push
