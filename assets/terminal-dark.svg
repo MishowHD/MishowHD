@@ -26,7 +26,7 @@
     <text x="40" y="324" font-size="18" fill="#e6edf3">security  linux  kubernetes  networking  C  python  git</text>
 
     <text x="40" y="362" font-size="18" fill="#e6edf3"><tspan>$ </tspan><tspan fill="#eec35e">cat stats.txt</tspan></text>
-    <text x="40" y="390" font-size="18" fill="#8b949e">repos 26 · commits 1857 · followers 11 · since 2021</text>
+    <text x="40" y="390" font-size="18" fill="#8b949e">repos 26 · commits 1859 · followers 11 · since 2021</text>
 
     <text x="40" y="426" font-size="18" fill="#e6edf3"><tspan>$ </tspan><tspan class="cursor" fill="#eec35e">█</tspan></text>
   </g>
