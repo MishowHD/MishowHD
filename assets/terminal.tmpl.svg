@@ -11,7 +11,7 @@
   <path d="M16 60H1064" stroke="{{BORDER}}" stroke-width="1"/>
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace">
-    <text x="40" y="44" font-size="16" font-weight="600" fill="{{ACCENT}}">~/portfolio</text>
+    <text x="40" y="44" font-size="16" font-weight="600" fill="{{ACCENT}}">giacomo@polimi: ~</text>
     <text x="1040" y="44" font-size="15" text-anchor="end" fill="{{MUTED}}">zsh</text>
 
     <text x="40" y="98" font-size="18" fill="{{FG}}"><tspan>$ </tspan><tspan fill="{{ACCENT}}">whoami</tspan></text>
