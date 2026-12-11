@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="516" viewBox="0 0 1080 516" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="546" viewBox="0 0 1080 546" role="img" aria-labelledby="t">
   <title id="t">Giacomo Di Clerico — computer engineering student · cybersecurity</title>
 
   <style>
@@ -14,38 +14,38 @@
     <text x="40" y="44" font-size="16" font-weight="600" fill="{{ACCENT}}">~/portfolio</text>
     <text x="1040" y="44" font-size="15" text-anchor="end" fill="{{MUTED}}">zsh</text>
 
-    <text x="40" y="96" font-size="20" fill="{{FG}}"><tspan>$ </tspan><tspan fill="{{ACCENT}}">whoami</tspan></text>
-    <text x="40" y="142" font-size="40" font-weight="600" fill="{{FG}}">Giacomo Di Clerico</text>
-    <text x="40" y="172" font-size="20" fill="{{MUTED}}">computer engineering student · cybersecurity</text>
+    <text x="40" y="98" font-size="18" fill="{{FG}}"><tspan>$ </tspan><tspan fill="{{ACCENT}}">whoami</tspan></text>
+    <text x="40" y="138" font-size="36" font-weight="600" fill="{{FG}}">Giacomo Di Clerico</text>
+    <text x="40" y="166" font-size="18" fill="{{MUTED}}">computer engineering student · cybersecurity</text>
 
-    <text x="40" y="212" font-size="20" fill="{{FG}}"><tspan>$ </tspan><tspan fill="{{ACCENT}}">cat about.txt</tspan></text>
-    <text x="40" y="242" font-size="20" fill="{{FG}}">Sysadmin at POuL — the open source student lab at Polimi.</text>
-    <text x="40" y="268" font-size="20" fill="{{FG}}">nixpkgs maintainer</text>
+    <text x="40" y="220" font-size="18" fill="{{FG}}"><tspan>$ </tspan><tspan fill="{{ACCENT}}">cat about.txt</tspan></text>
+    <text x="40" y="248" font-size="18" fill="{{FG}}">Sysadmin at POuL — the open source student lab at Polimi.</text>
+    <text x="40" y="272" font-size="18" fill="{{FG}}">nixpkgs maintainer</text>
 
-    <text x="40" y="308" font-size="20" fill="{{FG}}"><tspan>$ </tspan><tspan fill="{{ACCENT}}">ls ~/skills/</tspan></text>
-    <text x="40" y="338" font-size="20" fill="{{FG}}">security  linux  nix  kubernetes  networking  C  python  git</text>
+    <text x="40" y="326" font-size="18" fill="{{FG}}"><tspan>$ </tspan><tspan fill="{{ACCENT}}">ls ~/skills/</tspan></text>
+    <text x="40" y="354" font-size="18" fill="{{FG}}">security  linux  nix  kubernetes  networking  C  python  git</text>
 
-    <text x="40" y="378" font-size="20" fill="{{FG}}"><tspan>$ </tspan><tspan fill="{{ACCENT}}">cat stats.txt</tspan></text>
-    <text x="140" y="412" font-size="20" text-anchor="end" fill="{{MUTED}}">repos</text>
-    <text x="160" y="412" font-size="20" fill="{{FG}}">{{REPOS}}</text>
-    <text x="390" y="412" font-size="20" text-anchor="end" fill="{{MUTED}}">commits</text>
-    <text x="410" y="412" font-size="20" fill="{{FG}}">{{COMMITS}}</text>
-    <text x="660" y="412" font-size="20" text-anchor="end" fill="{{MUTED}}">followers</text>
-    <text x="680" y="412" font-size="20" fill="{{FG}}">{{FOLLOWERS}}</text>
-    <text x="920" y="412" font-size="20" text-anchor="end" fill="{{MUTED}}">since</text>
-    <text x="940" y="412" font-size="20" fill="{{FG}}">{{SINCE}}</text>
+    <text x="40" y="408" font-size="18" fill="{{FG}}"><tspan>$ </tspan><tspan fill="{{ACCENT}}">cat stats.txt</tspan></text>
+    <text x="140" y="440" font-size="18" text-anchor="end" fill="{{MUTED}}">repos</text>
+    <text x="160" y="440" font-size="18" fill="{{FG}}">{{REPOS}}</text>
+    <text x="390" y="440" font-size="18" text-anchor="end" fill="{{MUTED}}">commits</text>
+    <text x="410" y="440" font-size="18" fill="{{FG}}">{{COMMITS}}</text>
+    <text x="660" y="440" font-size="18" text-anchor="end" fill="{{MUTED}}">followers</text>
+    <text x="680" y="440" font-size="18" fill="{{FG}}">{{FOLLOWERS}}</text>
+    <text x="920" y="440" font-size="18" text-anchor="end" fill="{{MUTED}}">since</text>
+    <text x="940" y="440" font-size="18" fill="{{FG}}">{{SINCE}}</text>
 
-    <text x="140" y="440" font-size="20" text-anchor="end" fill="{{MUTED}}">prs</text>
-    <text x="160" y="440" font-size="20" fill="{{FG}}">{{PRS}}</text>
-    <text x="390" y="440" font-size="20" text-anchor="end" fill="{{MUTED}}">merged</text>
-    <text x="410" y="440" font-size="20" fill="{{FG}}">{{MERGED}}</text>
-    <text x="660" y="440" font-size="20" text-anchor="end" fill="{{MUTED}}">issues</text>
-    <text x="680" y="440" font-size="20" fill="{{FG}}">{{ISSUES}}</text>
-    <text x="920" y="440" font-size="20" text-anchor="end" fill="{{MUTED}}">reviews</text>
-    <text x="940" y="440" font-size="20" fill="{{FG}}">{{REVIEWS}}</text>
+    <text x="140" y="466" font-size="18" text-anchor="end" fill="{{MUTED}}">prs</text>
+    <text x="160" y="466" font-size="18" fill="{{FG}}">{{PRS}}</text>
+    <text x="390" y="466" font-size="18" text-anchor="end" fill="{{MUTED}}">merged</text>
+    <text x="410" y="466" font-size="18" fill="{{FG}}">{{MERGED}}</text>
+    <text x="660" y="466" font-size="18" text-anchor="end" fill="{{MUTED}}">issues</text>
+    <text x="680" y="466" font-size="18" fill="{{FG}}">{{ISSUES}}</text>
+    <text x="920" y="466" font-size="18" text-anchor="end" fill="{{MUTED}}">reviews</text>
+    <text x="940" y="466" font-size="18" fill="{{FG}}">{{REVIEWS}}</text>
 
-    <text x="40" y="478" font-size="20" fill="{{FG}}"><tspan>$ </tspan><tspan class="cursor" fill="{{ACCENT}}">█</tspan></text>
+    <text x="40" y="504" font-size="18" fill="{{FG}}"><tspan>$ </tspan><tspan class="cursor" fill="{{ACCENT}}">█</tspan></text>
   </g>
 
-  <rect x="16" y="16" width="1048" height="480" rx="10" fill="none" stroke="{{BORDER}}" stroke-width="1"/>
+  <rect x="16" y="16" width="1048" height="510" rx="10" fill="none" stroke="{{BORDER}}" stroke-width="1"/>
 </svg>
