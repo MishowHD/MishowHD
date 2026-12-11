@@ -14,7 +14,7 @@
 
     <text x="40" y="192" font-size="18" fill="{{FG}}"><tspan>$ </tspan><tspan fill="{{ACCENT}}">cat about.txt</tspan></text>
     <text x="40" y="220" font-size="18" fill="{{FG}}">Sysadmin at POuL — the open source student lab at Polimi.</text>
-    <text x="40" y="244" font-size="18" fill="{{FG}}">nixpkgs maintainer</text>
+    <text x="40" y="244" font-size="18" fill="{{FG}}">open source maintainer — nixpkgs</text>
 
     <text x="40" y="298" font-size="18" fill="{{FG}}"><tspan>$ </tspan><tspan fill="{{ACCENT}}">ls ~/skills/</tspan></text>
     <text x="40" y="326" font-size="18" fill="{{FG}}">security  linux  nix  kubernetes  networking  C  python  git</text>
