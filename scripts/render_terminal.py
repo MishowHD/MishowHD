@@ -17,16 +17,18 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TEMPLATE = os.path.join(ROOT, "assets", "terminal.tmpl.svg")
 
 THEMES = {
+    # GitHub dark palette, with a gruvbox yellow accent.
     "dark": {
         "FG": "#e6edf3",
-        "ACCENT": "#eec35e",
+        "ACCENT": "#fabd2f",
         "MUTED": "#8b949e",
         "BORDER": "#30363d",
         "TITLE_BG": "#161b22",
     },
+    # GitHub light palette, with the gruvbox light accent.
     "light": {
         "FG": "#1f2328",
-        "ACCENT": "#9a6700",
+        "ACCENT": "#b57614",
         "MUTED": "#59636e",
         "BORDER": "#d0d7de",
         "TITLE_BG": "#f6f8fa",

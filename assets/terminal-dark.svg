@@ -8,22 +8,22 @@
   </style>
 
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace">
-    <text x="40" y="70" font-size="18" fill="#e6edf3"><tspan>$ </tspan><tspan fill="#eec35e">whoami</tspan></text>
+    <text x="40" y="70" font-size="18" fill="#e6edf3"><tspan>$ </tspan><tspan fill="#fabd2f">whoami</tspan></text>
     <text x="40" y="110" font-size="36" font-weight="600" fill="#e6edf3">Giacomo Di Clerico</text>
     <text x="40" y="138" font-size="18" fill="#8b949e">computer engineering student · cybersecurity</text>
 
-    <text x="40" y="192" font-size="18" fill="#e6edf3"><tspan>$ </tspan><tspan fill="#eec35e">cat about.txt</tspan></text>
+    <text x="40" y="192" font-size="18" fill="#e6edf3"><tspan>$ </tspan><tspan fill="#fabd2f">cat about.txt</tspan></text>
     <text x="40" y="220" font-size="18" fill="#e6edf3">Sysadmin at POuL — the open source student lab at Polimi.</text>
     <text x="40" y="244" font-size="18" fill="#e6edf3">open source maintainer — nixpkgs</text>
 
-    <text x="40" y="298" font-size="18" fill="#e6edf3"><tspan>$ </tspan><tspan fill="#eec35e">ls ~/skills/</tspan></text>
+    <text x="40" y="298" font-size="18" fill="#e6edf3"><tspan>$ </tspan><tspan fill="#fabd2f">ls ~/skills/</tspan></text>
     <text x="40" y="326" font-size="18" fill="#e6edf3">security  linux  nix  kubernetes  networking  C  python  git</text>
 
-    <text x="40" y="380" font-size="18" fill="#e6edf3"><tspan>$ </tspan><tspan fill="#eec35e">cat stats.txt</tspan></text>
+    <text x="40" y="380" font-size="18" fill="#e6edf3"><tspan>$ </tspan><tspan fill="#fabd2f">cat stats.txt</tspan></text>
     <text x="140" y="412" font-size="18" text-anchor="end" fill="#8b949e">repos</text>
     <text x="160" y="412" font-size="18" fill="#e6edf3">26</text>
     <text x="390" y="412" font-size="18" text-anchor="end" fill="#8b949e">commits</text>
-    <text x="410" y="412" font-size="18" fill="#e6edf3">1866</text>
+    <text x="410" y="412" font-size="18" fill="#e6edf3">1875</text>
     <text x="660" y="412" font-size="18" text-anchor="end" fill="#8b949e">followers</text>
     <text x="680" y="412" font-size="18" fill="#e6edf3">11</text>
     <text x="920" y="412" font-size="18" text-anchor="end" fill="#8b949e">since</text>
@@ -32,13 +32,13 @@
     <text x="140" y="438" font-size="18" text-anchor="end" fill="#8b949e">prs</text>
     <text x="160" y="438" font-size="18" fill="#e6edf3">33</text>
     <text x="390" y="438" font-size="18" text-anchor="end" fill="#8b949e">merged</text>
-    <text x="410" y="438" font-size="18" fill="#e6edf3">24</text>
+    <text x="410" y="438" font-size="18" fill="#e6edf3">25</text>
     <text x="660" y="438" font-size="18" text-anchor="end" fill="#8b949e">issues</text>
     <text x="680" y="438" font-size="18" fill="#e6edf3">6</text>
     <text x="920" y="438" font-size="18" text-anchor="end" fill="#8b949e">reviews</text>
     <text x="940" y="438" font-size="18" fill="#e6edf3">7</text>
 
-    <text x="40" y="476" font-size="18" fill="#e6edf3"><tspan>$ </tspan><tspan class="cursor" fill="#eec35e">█</tspan></text>
+    <text x="40" y="476" font-size="18" fill="#e6edf3"><tspan>$ </tspan><tspan class="cursor" fill="#fabd2f">█</tspan></text>
   </g>
 
   <rect x="16" y="16" width="1048" height="482" rx="10" fill="none" stroke="#30363d" stroke-width="1"/>
