@@ -23,7 +23,7 @@
     <text x="140" y="412" font-size="18" text-anchor="end" fill="#59636e">repos</text>
     <text x="160" y="412" font-size="18" fill="#1f2328">27</text>
     <text x="390" y="412" font-size="18" text-anchor="end" fill="#59636e">commits</text>
-    <text x="410" y="412" font-size="18" fill="#1f2328">2027</text>
+    <text x="410" y="412" font-size="18" fill="#1f2328">2044</text>
     <text x="660" y="412" font-size="18" text-anchor="end" fill="#59636e">followers</text>
     <text x="680" y="412" font-size="18" fill="#1f2328">11</text>
     <text x="920" y="412" font-size="18" text-anchor="end" fill="#59636e">since</text>
@@ -32,7 +32,7 @@
     <text x="140" y="438" font-size="18" text-anchor="end" fill="#59636e">prs</text>
     <text x="160" y="438" font-size="18" fill="#1f2328">36</text>
     <text x="390" y="438" font-size="18" text-anchor="end" fill="#59636e">merged</text>
-    <text x="410" y="438" font-size="18" fill="#1f2328">25</text>
+    <text x="410" y="438" font-size="18" fill="#1f2328">26</text>
     <text x="660" y="438" font-size="18" text-anchor="end" fill="#59636e">issues</text>
     <text x="680" y="438" font-size="18" fill="#1f2328">6</text>
     <text x="920" y="438" font-size="18" text-anchor="end" fill="#59636e">reviews</text>
